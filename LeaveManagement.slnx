@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LeaveManagement.Api/LeaveManagement.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LeaveManagement.Tests/LeaveManagement.Tests.csproj" />
+  </Folder>
+</Solution>
